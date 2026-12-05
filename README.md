@@ -160,14 +160,12 @@ plt.show()
 # Output waveform
 
 # PSK
-```
+
 <img width="1190" height="790" alt="image" src="https://github.com/user-attachments/assets/8b14d84d-56b9-424c-89d2-c1d87383cabb" />
 
-```
 # QPSK
-```
+
 <img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/354fbb8b-04e1-4d69-8ae9-25f169763d85" />
 
-```
 # RESULT
 Thus, the Python program for the modulation and demodulation of PSK and QPSK has been successfully simulated and verified.
