@@ -1,7 +1,7 @@
-# PSK
+# PSK AND QPSK
 
 # Aim
-Write a simple Python program for the modulation and demodulation of PSK and QPSK.
+Write a simple Python program to modulate and demodulate PSK and QPSK.
 
 # Tools required
 Python IDE with Numpy and Scipy Libraries or Colab
@@ -11,7 +11,7 @@ Phase Shift Keying (PSK)
 PSK is a digital modulation technique in which the phase of the carrier signal is changed according to the input binary data while amplitude and frequency remain constant. s(t)=Accos(2πfct+ϕ) Here, different phase values represent binary 0 and 1. PSK provides good noise immunity and is widely used in wireless communication systems.
 
 Quadrature Phase Shift Keying (QPSK)
-QPSK is an advanced form of PSK that uses four different phase shifts to represent two bits per symbol, improving bandwidth efficiency. s(t)=Accos(2πfct+θ) QPSK is commonly used in satellite communication, digital TV, and mobile networks because it supports higher data transmission rates.
+QPSK is an advanced form of PSK that uses four different phase shifts to represent two bits per symbol, improving bandwidth efficiency. s(t)=Accos(2πfct+θ).QPSK is commonly used in satellite communication, digital TV, and mobile networks because it supports higher data transmission rates.
 
 # Program
 
